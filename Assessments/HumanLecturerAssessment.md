@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: nice honest review of the skills - refining might make it less repetitive and technical, at least the time-saving expection was met; nice that the skill prompts the LLM to re-visit the ADR; some explicit quality gates/checklist might have been nice; the last section for evaluating the skill seems a little unusual to me, but if it feels that it works then it works; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 4.75b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI git commands are the most straightforward option here, so nice
+
+## Task 2
+- Awarded: 0.5b
+- Commentary: would have been better to account for AST-based parsing (you mention experimenting with splitting by functions - should have kept that, maybe long functions and non-code files could be split by lines like you did); but it is good that your chunks overlap - that prevents loss of context-based information about the chunk
+
+## Task 3
+- Awarded: 1.25b
+- Commentary: for embedding, TF-IDF is an okay choice, but it would have been more fitting to use an embedding model (even if just a small one, to try it); embedding in only the code I appreciate, note that this comes with a tradeoff - you look for similar codes in whole repository, without positive bias towards codes in the same folder (if you embedded also e.g. the path on disk), in different situations your approach might be good (repository-level consistency of codes) or bad (if in different subfolders of one repository there are different consistency rules); joblib storage is an interesting choice, definitely better than plain JSON, even better would be vector database
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine similarity is default, but also the best for vector similarity in most cases
+
+## Task 5
+- Awarded: 1b
+- Commentary: nice that for most parts the code was fixed; great that you analysed failure causes
+
+## Bonus 1
+- Awarded: 1b
+- Commentary: obtaining relevant code via deterministic symbol resolve + embeddings for similar irrelevant code for consistency is a very reasonable option; interesting that more sophisticated code splitting worked worse in your experiment - just like chunk size/count, it would be interesting to learn more on bigger data; cool catch about description/code inconsistency
