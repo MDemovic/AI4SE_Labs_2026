@@ -1,0 +1,32 @@
+I compared the four Codex setups using my ratings, total tokens and total
+elapsed time for the four Dragon Rider questions.
+
+Setup                Avg. quality  Total tokens  Token score   Time (s)  Time score  Overall
+-------------------  ------------  ------------  -----------  ---------  ----------  -------
+Basic prompting              8.03       664,519         8.46    131.901        6.81     7.89
+Rude prompting               8.90       561,944        10.00     89.867       10.00     9.27
+AGENTS.md                    8.98       957,346         5.87    118.801        7.56     8.22
+AGENTS.md + grep             9.08       992,954         5.66    220.958        4.07     7.67
+
+Keep in mind, since I didnt want the 10 scores for time and token count to affect the difference that
+much, I used for them 10 x the lowest total / the setup's total.
+So answer quality counts for two-thirds of the overall score and the tokens and time
+each count for one-sixth + I rounded after calculating the overall score.
+
+I would pick rude prompting, If we are measuring it just like this. It scored 9.27 overall, the answer quality was great and with the least amount of tokens and time.
+AGENTS.md + grep had the best answer quality but came last overall, due to the time and tokens.
+
+But since in Task 2 I reused the Task 1 conversation, it probably helped a lot with the time and token amount.
+If we were to take that into account, which would make sense that table would look like this:
+
+Setup                Avg. quality  Total tokens  Token score   Time (s)  Time score  Overall
+-------------------  ------------  ------------  -----------  ---------  ----------  -------
+Basic prompting              8.03       664,519        10.00    131.901        9.01     8.52
+Rude prompting               8.90     1,226,463         5.42    221.768        5.36     7.73
+AGENTS.md                    8.98       957,346         6.94    118.801       10.00     8.81
+AGENTS.md + grep             9.08       992,954         6.69    220.958        5.38     8.06
+
+Here I counted both Task 1 and Task 2 for the rude setup's tokens and time.
+With those totals, I would pick AGENTS.md. It scored 8.81 overall.
+
+My ratings and explanations are in ratings.json.

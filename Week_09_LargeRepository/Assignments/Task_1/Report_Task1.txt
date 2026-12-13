@@ -1,0 +1,13 @@
+As usual I used Codex with its repository exploration workflow to answer
+four questions about the Dragon Rider.
+
+Summary: GPT-6.2 SOL with Medium reasoning.
+
+Question     Input    Cached input    Output      Total   Elapsed (s)
+--------   -------    ------------    ------    -------   -----------
+1           99,461          88,576       981    100,442        26.244
+2          157,413         144,768     1,388    158,801        38.761
+3          203,857         189,568     1,371    205,228        35.574
+4          198,776         191,232     1,272    200,048        31.322
+
+All of the info is within results.json

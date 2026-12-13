@@ -1,0 +1,14 @@
+I started a fresh Codex session and asked it to use ripgrep (rg) to answer
+the same four questions about the Dragon Rider. Codex used the AGENTS.md
+files to narrow its searches and checked the matches in the source code.
+
+Summary: GPT-6.2 SOL with Medium reasoning.
+
+Question     Input    Cached input    Output      Total   Elapsed (s)
+--------   -------    ------------    ------    -------   -----------
+1           81,138          75,264     1,541     82,679        37.701
+2          221,085         193,920     2,683    223,768        64.788
+3          322,905         283,136     2,562    325,467        60.590
+4          358,600         343,936     2,440    361,040        57.879
+
+All of the info is within results.json

@@ -1,0 +1,3 @@
+# src/test
+
+Test source sets for this Maven module. See [`java`](java/AGENTS.md).

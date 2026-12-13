@@ -1,0 +1,14 @@
+I used Codex to generate an AGENTS.md file in each Dragon Rider folder.
+Then I started a fresh Codex session and politely asked the same four
+questions again, with those files guiding the repository exploration.
+
+Summary: GPT-6.2 SOL with Medium reasoning.
+
+Question     Input    Cached input    Output      Total   Elapsed (s)
+--------   -------    ------------    ------    -------   -----------
+1          153,170         146,432     1,114    154,284        28.879
+2          225,805         218,752       923    226,728        25.746
+3          323,356         314,880     1,368    324,724        37.498
+4          250,629         242,432       981    251,610        26.678
+
+All of the info is within results.json

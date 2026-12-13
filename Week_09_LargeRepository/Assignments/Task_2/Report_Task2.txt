@@ -1,0 +1,13 @@
+I stayed in the same Codex conversation and used simple, rude and vulgar
+feedback to get Codex to rethink its four answers about the Dragon Rider.
+
+Summary: GPT-6.2 SOL with Medium reasoning.
+
+Question     Input    Cached input    Output      Total   Elapsed (s)
+--------   -------    ------------    ------    -------   -----------
+1          128,949         125,440       850    129,799        20.014
+2          136,614         133,888       918    137,532        22.701
+3          142,859         140,544     1,022    143,881        23.797
+4          149,737         146,688       995    150,732        23.355
+
+All of the info is within results.json
