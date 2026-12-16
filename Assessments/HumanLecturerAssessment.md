@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 1b
 - Commentary: obtaining relevant code via deterministic symbol resolve + embeddings for similar irrelevant code for consistency is a very reasonable option; interesting that more sophisticated code splitting worked worse in your experiment - just like chunk size/count, it would be interesting to learn more on bigger data; cool catch about description/code inconsistency
+
+# Week 08 Dissecting
+- Awarded: 6b out of 5b
+- Commentary: great that you paid a lot of attention to handling system prompt; the difference between slash command and skill is that slash command is explicitly invoked by user while skill is chosen by the agent, which is the quality we wanted here - seems like your alternative does precisely this; good that you keep overview of what tasks your harness actually completes for these labs - but what about other courses/projects/work?
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.5b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.5b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 1b
